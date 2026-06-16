@@ -1,0 +1,90 @@
+.employee-Div{
+  max-width: 90%;
+}
+
+.employeeCard{
+    background: #fff;
+    padding: 24px;
+    max-width: 350px;
+    width: 100%;
+    border-radius: 20px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+.employeeCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.imgContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 60px;
+    width: 60px;
+    border-radius: 10px;
+}
+.update-btn{
+    background-color: transparent;
+    border-radius: 10px;
+    border: none;
+    height: 40px;
+    width: 45px;
+    
+}
+.update-btn:hover{
+    transition: all 0.1s ease;
+    background-color: #d5e6ff;
+}
+.delete-btn{
+    background-color: transparent;
+    border-radius: 10px;
+    border: none;
+    height: 40px;
+    width: 45px;
+}
+.delete-btn:hover{
+     transition: all 0.1s ease;
+    background-color: rgb(255, 193, 193);
+}
+.btns{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+@media (max-width: 768px) {
+
+  .employee-Div {
+    max-width: 100%;
+    padding: 0 10px;
+  }
+
+  .employeeCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    width: 100%;
+    height: auto; 
+    padding: 18px;
+  }
+
+  .imgContainer {
+    width: 50px;
+    height: 50px;
+  }
+
+  .btns {
+    gap: 12px;
+    margin-top: 15px;
+  }
+
+  .update-btn,
+  .delete-btn {
+    width: 40px;
+    height: 40px;
+  }
+}
